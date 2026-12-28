@@ -1,0 +1,48 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+*.venv
+Steering.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local calibration, personal settings, webcam diagnostics and logs.
+# The app recreates this folder on first run; none of it belongs in the repository.
+user_data/
+*.log
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.claude/settings.local.json
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+*.spec
+*.exe
+*.msi
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Download staging from tools/setup_model.py
+*.part

@@ -1,0 +1,17 @@
+# Camera Steering System - verified environment (Windows 11 x64, Python 3.12.10).
+#
+# Python 3.13 cannot be used for hand tracking: no mediapipe wheel supports it
+# with the Tasks API, and mediapipe 0.10.30 ships a libmediapipe.dll that fails
+# to load the hand model ("function 'free' not found"). See README.md.
+#
+# mediapipe 0.10.21 requires numpy<2, and opencv-contrib-python is the OpenCV
+# build it depends on. Do not also install opencv-python in the same venv.
+
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+pygame==2.6.1
+pyautogui==0.9.54
+
+# Development / testing
+pytest==9.2.0
